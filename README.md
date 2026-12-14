@@ -7,7 +7,7 @@
     <td width="55%" valign="middle">
       <h2 align="center">👨‍💻 About Me</h2>
       <ul>
-        <li><em>I'm Vincent, an Information Technology graduate based in Cebu, Philippines.</em></li>
+        <li><em>I'm Vincent, a Website | Software Developer.</em></li>
         <li><em>I care about clean code, simple interfaces, and tools people enjoy using.</em></li>
         <li><em>I'm growing as a full-stack developer by building CRM systems and productivity apps.</em></li>
         <li><em>I use AI tools to build quickly and keep learning with every project I ship.</em></li>
