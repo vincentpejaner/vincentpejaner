@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./images/banner.jpg" alt="Finally you found me — Vincent Pejaner’s profile banner" width="100%" />
+</p>
+
 <table width="100%">
   <tr>
     <td width="55%" valign="middle">
