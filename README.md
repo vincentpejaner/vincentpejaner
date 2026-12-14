@@ -20,19 +20,19 @@
 </table>
 
 <p align="center">
-  <strong><a href="https://vincentpejaner.vercel.app/">Portfolio ↗</a></strong>
-  &nbsp;·&nbsp;
-  <a href="mailto:jhonvincentpejaner23@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/vincent.pejaner">Facebook ↗</a>
+  <a href="https://vincentpejaner.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit Vincent's portfolio" /></a>
+  &nbsp;
+  <a href="mailto:jhonvincentpejaner23@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Vincent" /></a>
+  &nbsp;
+  <a href="https://www.facebook.com/vincent.pejaner"><img src="https://img.shields.io/badge/Facebook-334155?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Find Vincent on Facebook" /></a>
 </p>
 
 <p align="center">
-  <a href="#selected-work">Projects</a>
-  &nbsp;·&nbsp;
-  <a href="#technology-stack">Stack</a>
-  &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/Projects-475569?style=flat" alt="Jump to selected projects" /></a>
+  &nbsp;
+  <a href="#technology-stack"><img src="https://img.shields.io/badge/Stack-475569?style=flat" alt="Jump to the technology stack" /></a>
+  &nbsp;
+  <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-475569?style=flat" alt="Jump to GitHub activity" /></a>
 </p>
 
 ## Selected work
