@@ -80,3 +80,7 @@ I'm an Information Technology graduate. My current work includes maintaining CRM
 </div>
 
 </details>
+
+<p align="center">
+  <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
+</p>
