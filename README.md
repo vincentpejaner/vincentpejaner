@@ -59,6 +59,10 @@ My current work includes maintaining CRM systems, integrating APIs and databases
 - **Data and authentication** · Supabase, Firebase, MySQL
 - **Web publishing and tools** · WordPress, Git, GitHub, VS Code
 
+<p align="center">
+  <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
+</p>
+
 ## GitHub activity
 
 <!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
@@ -86,7 +90,3 @@ My current work includes maintaining CRM systems, integrating APIs and databases
 </div>
 
 </details>
-
-<p align="center">
-  <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
-</p>
