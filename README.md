@@ -44,12 +44,21 @@
   <img src="https://img.shields.io/badge/Git-C33B23?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-0066A6?style=for-the-badge" alt="Visual Studio Code" />
+  <br />
+  <img src="https://img.shields.io/badge/Node.js-2E6D31?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-333333?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/HTML5-B83D20?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-5836A3?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#" />
+  <br />
+  <img src="https://img.shields.io/badge/C-274C84?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Python-306998?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/IoT-0F766E?style=for-the-badge" alt="IoT" />
+  <img src="https://img.shields.io/badge/Flutter-075985?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Wix-111827?style=for-the-badge&amp;logo=wix&amp;logoColor=white" alt="Wix" />
 </p>
 
 <p align="center">
   <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
 </p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;include_all_commits=true&amp;number_format=long&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=22D3EE" alt="Vincent's GitHub statistics, including total commits" />
-</div>
