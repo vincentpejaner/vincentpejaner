@@ -1,13 +1,19 @@
-<div align="center">
-  <img src="./images/banner.jpg" alt="Finally you found me — Vincent Pejaner’s profile banner" width="100%" />
-</div>
-
-<h1 align="center">Vincent Pejaner</h1>
-
-<p align="center">
-  <strong>Full-stack developer · Cebu, Philippines</strong><br />
-  I build CRM systems, productivity apps, and websites that simplify everyday work.
-</p>
+<table width="100%">
+  <tr>
+    <td width="55%" valign="middle">
+      <h2 align="center">👨‍💻 About Me</h2>
+      <ul>
+        <li><em>I'm Vincent, an Information Technology graduate based in Cebu, Philippines.</em></li>
+        <li><em>I care about clean code, simple interfaces, and tools people enjoy using.</em></li>
+        <li><em>I'm growing as a full-stack developer by building CRM systems and productivity apps.</em></li>
+        <li><em>I use AI tools to build quickly and keep learning with every project I ship.</em></li>
+      </ul>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <img src="./images/home%20image.jpg" alt="A cat in a mint-green shirt working at a laptop" width="320" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <strong><a href="https://vincentpejaner.vercel.app/">Portfolio ↗</a></strong>
@@ -47,7 +53,7 @@ Responsive author websites with book catalogs, online sales, and search optimiza
 
 ## Technology stack
 
-I'm an Information Technology graduate. My current work includes maintaining CRM systems, integrating APIs and databases, and automating manual workflows.
+My current work includes maintaining CRM systems, integrating APIs and databases, and automating manual workflows.
 
 - **Application development** · JavaScript, React, Java
 - **Data and authentication** · Supabase, Firebase, MySQL
