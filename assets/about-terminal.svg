@@ -19,7 +19,7 @@
     <text x="841" y="25" text-anchor="end" fill="#9aaec7" font-size="12" letter-spacing="2">ABOUT ME</text>
     <path d="M1 42h858" stroke="#31435c"/>
     <rect x="16" y="54" width="828" height="37" rx="6" fill="#0b121f" stroke="#26374f"/>
-    <text x="29" y="78" font-size="15" fill="#cbd8e8"><tspan fill="#81c7a3">vincentpejaner@github</tspan><tspan fill="#a8bad1">:~$ </tspan>neofetch</text>
+    <text x="29" y="78" font-size="15" fill="#cbd8e8"><tspan fill="#81c7a3">vincentpejaner@github</tspan><tspan fill="#a8bad1">:~$ </tspan>vincentfetch</text>
     <rect x="301" y="66" width="8" height="14" rx="1" fill="#81c7a3" opacity=".8"/>
     <rect x="16" y="104" width="280" height="260" rx="8" fill="#0a111e" stroke="#2c415c"/>
     <g transform="translate(27 105)" fill="none" stroke-linecap="round">
