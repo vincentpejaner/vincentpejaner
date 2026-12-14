@@ -47,10 +47,7 @@
 
 <!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph-dark.svg" />
-    <img src="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph.svg" alt="Pac-Man and ghosts moving through a maze built from Vincent's GitHub contributions" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph-dark.svg" alt="Pac-Man and ghosts moving through a maze built from Vincent's GitHub contributions" width="100%" />
 </div>
 
 <div align="center">
