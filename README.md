@@ -30,7 +30,7 @@
 <p align="center">
   <a href="#selected-work"><img src="https://img.shields.io/badge/Projects-475569?style=flat" alt="Jump to selected projects" /></a>
   &nbsp;
-  <a href="#technology-stack"><img src="https://img.shields.io/badge/Stack-475569?style=flat" alt="Jump to the technology stack" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Stack-475569?style=flat" alt="Jump to the technology stack" /></a>
   &nbsp;
   <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-475569?style=flat" alt="Jump to GitHub activity" /></a>
 </p>
@@ -55,13 +55,23 @@ Responsive author websites with book catalogs, online sales, and search optimiza
 
 [Andrew Patrick Craig](https://andrewpatricktimothymichaelcraig.com/) · [Juliette Bellot Toulon](https://juliettetoulon.com/) · [Curt Orloff](https://curtorloff.com/) · [Joy Widmark](https://joywidmark.com/)
 
-## Technology stack
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Java-B45309?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Supabase-087A54?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-AD2F19?style=for-the-badge&amp;logo=firebase&amp;logoColor=FFCA28" alt="Firebase" />
+  <br />
+  <img src="https://img.shields.io/badge/MySQL-286486?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&amp;logo=wordpress&amp;logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Git-C33B23?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-0066A6?style=for-the-badge" alt="Visual Studio Code" />
+</p>
 
 My current work includes maintaining CRM systems, integrating APIs and databases, and automating manual workflows.
-
-- **Application development** · JavaScript, React, Java
-- **Data and authentication** · Supabase, Firebase, MySQL
-- **Web publishing and tools** · WordPress, Git, GitHub, VS Code
 
 <p align="center">
   <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
