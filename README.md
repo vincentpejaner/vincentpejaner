@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="Vincent Pejaner — Full-stack developer" width="100%" />
+  <img src="./images/banner.jpg" alt="Finally you found me — Vincent Pejaner’s profile banner" width="100%" />
 </div>
 
 <div align="center">
