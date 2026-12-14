@@ -2,22 +2,12 @@
   <img src="./images/banner.jpg" alt="Finally you found me — Vincent Pejaner’s profile banner" width="100%" />
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="55%" valign="middle">
-      <h2 align="center">👨‍💻 About Me</h2>
-      <ul>
-        <li><em>I'm Vincent, a Website | Software Developer.</em></li>
-        <li><em>I care about clean code, simple interfaces, and tools people enjoy using.</em></li>
-        <li><em>I'm growing as a full-stack developer by building CRM systems and productivity apps.</em></li>
-        <li><em>I use AI tools to build quickly and keep learning with every project I ship.</em></li>
-      </ul>
-    </td>
-    <td width="45%" valign="middle" align="center">
-      <img src="./images/home%20image.jpg" alt="A cat in a mint-green shirt working at a laptop" width="320" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/main/assets/about-terminal-mobile.svg" />
+    <img src="./assets/about-terminal.svg" alt="About Vincent Pejaner (@vincentpejaner). Website and software developer building CRM systems and productivity apps with JavaScript, React, and Supabase. Focused on clean code, simple interfaces, and AI-assisted development. The terminal shows a dot-matrix portrait of Vincent's cat avatar at a computer." width="100%" />
+  </picture>
+</div>
 
 <p align="center">
   <a href="https://vincentpejaner.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit Vincent's portfolio" /></a>
