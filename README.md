@@ -9,6 +9,13 @@
   </picture>
 </div>
 
+## GitHub activity
+
+<!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph-dark.svg" alt="Pac-Man and ghosts moving through a maze built from Vincent's GitHub contributions" width="100%" />
+</div>
+
 <p align="center">
   <a href="https://vincentpejaner.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit Vincent's portfolio" /></a>
   &nbsp;
@@ -42,13 +49,6 @@
 <p align="center">
   <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
 </p>
-
-## GitHub activity
-
-<!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph-dark.svg" alt="Pac-Man and ghosts moving through a maze built from Vincent's GitHub contributions" width="100%" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;include_all_commits=true&amp;number_format=long&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=22D3EE" alt="Vincent's GitHub statistics, including total commits" />
