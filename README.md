@@ -5,7 +5,7 @@
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/main/assets/about-terminal-mobile.svg" />
-    <img src="./assets/about-terminal.svg" alt="About Vincent Pejaner (@vincentpejaner). Website and software developer building CRM systems and productivity apps with JavaScript, React, and Supabase. Focused on clean code, simple interfaces, and AI-assisted development. The terminal shows a dot-matrix portrait of Vincent's cat avatar at a computer." width="100%" />
+    <img src="./assets/about-terminal.svg" alt="About Vincent Pejaner (@vincentpejaner). Website | software developer building CRM systems and productivity apps with JavaScript, React, and Supabase. Focused on clean code, simple interfaces, and AI-assisted development. The terminal shows a dot-matrix portrait of Vincent's cat avatar at a computer." width="100%" />
   </picture>
 </div>
 
