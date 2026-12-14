@@ -63,6 +63,14 @@ I also build and optimize WordPress websites with responsive layouts, e-commerce
 
 ## GitHub activity
 
+<!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/vincentpejaner/vincentpejaner/contribution-animation/pacman-contribution-graph.svg" alt="Pac-Man and ghosts moving through a maze built from Vincent's GitHub contributions" width="100%" />
+  </picture>
+</div>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=22D3EE" />

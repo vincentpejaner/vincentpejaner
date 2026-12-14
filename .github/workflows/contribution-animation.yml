@@ -1,0 +1,65 @@
+name: Contribution Animation
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contribution-animation.yml]
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-animation
+
+jobs:
+  update-animation:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Install the animation renderer
+        run: npm install --no-save --no-package-lock --ignore-scripts pacman-contribution-graph@5.0.0
+
+      - name: Generate light and dark contribution animations
+        env:
+          CONTRIBUTION_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node --input-type=module <<'NODE'
+          import { mkdirSync, writeFileSync } from 'node:fs';
+          import { ArcadeRenderer } from 'pacman-contribution-graph';
+
+          mkdirSync('dist', { recursive: true });
+
+          for (const [theme, suffix] of [['github', ''], ['github-dark', '-dark']]) {
+            let animation;
+            const renderer = new ArcadeRenderer({
+              game: 'pacman',
+              platform: 'github',
+              username: process.env.CONTRIBUTION_USER,
+              gameTheme: theme,
+              githubSettings: { accessToken: process.env.GITHUB_TOKEN },
+              svgCallback: (svg) => { animation = svg; },
+            });
+            await renderer.start();
+
+            if (!animation?.startsWith('<svg')) {
+              throw new Error(`No SVG generated for ${theme}`);
+            }
+            writeFileSync(`dist/pacman-contribution-graph${suffix}.svg`, animation);
+          }
+          NODE
+
+      - name: Publish animation assets
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: contribution-animation
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
