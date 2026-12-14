@@ -9,7 +9,7 @@
   </picture>
 </div>
 
-## GitHub activity
+
 
 <!-- Animated SVGs are published by .github/workflows/contribution-animation.yml. -->
 <div align="center">
