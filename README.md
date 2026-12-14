@@ -63,20 +63,6 @@
   </picture>
 </div>
 
-<details>
-<summary>GitHub stats and languages</summary>
-
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=22D3EE" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;title_color=2563EB&amp;text_color=334155&amp;icon_color=0891B2" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=00000000&amp;title_color=2563EB&amp;text_color=334155&amp;icon_color=0891B2" alt="Vincent's GitHub statistics" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentpejaner&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=60A5FA&amp;text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentpejaner&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2563EB&amp;text_color=334155" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vincentpejaner&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2563EB&amp;text_color=334155" alt="Vincent's most-used public repository languages" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=vincentpejaner&amp;include_all_commits=true&amp;number_format=long&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0D1117&amp;title_color=60A5FA&amp;text_color=C9D1D9&amp;icon_color=22D3EE" alt="Vincent's GitHub statistics, including total commits" />
 </div>
-
-</details>
