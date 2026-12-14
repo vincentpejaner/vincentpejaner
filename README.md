@@ -28,32 +28,10 @@
 </p>
 
 <p align="center">
-  <a href="#selected-work"><img src="https://img.shields.io/badge/Projects-475569?style=flat" alt="Jump to selected projects" /></a>
-  &nbsp;
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Stack-475569?style=flat" alt="Jump to the technology stack" /></a>
   &nbsp;
   <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-475569?style=flat" alt="Jump to GitHub activity" /></a>
 </p>
-
-## Selected work
-
-### CRM Management System
-
-A CRM for importing, assigning, and tracking leads. It uses role-based access to control what each team member can see and sends real-time notifications as leads move through the workflow.
-
-`React` · `Supabase` · [Open CRM ↗](https://casaamorosasync.vercel.app/)
-
-### Personal Work Hub
-
-A workspace for planning daily tasks and tracking progress, with real-time sync to keep changes up to date across devices.
-
-`React` · `Firebase` · [Open Work Hub ↗](https://personal-work-hub.vercel.app/)
-
-### WordPress websites
-
-Responsive author websites with book catalogs, online sales, and search optimization.
-
-[Andrew Patrick Craig](https://andrewpatricktimothymichaelcraig.com/) · [Juliette Bellot Toulon](https://juliettetoulon.com/) · [Curt Orloff](https://curtorloff.com/) · [Joy Widmark](https://joywidmark.com/)
 
 <h2 align="center">Tech Stack</h2>
 
@@ -70,8 +48,6 @@ Responsive author websites with book catalogs, online sales, and search optimiza
   <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-0066A6?style=for-the-badge" alt="Visual Studio Code" />
 </p>
-
-My current work includes maintaining CRM systems, integrating APIs and databases, and automating manual workflows.
 
 <p align="center">
   <img src="./images/pixel-calico.png" alt="Sleepy pixel-art calico cat with half-lidded amber eyes" width="192" height="192" />
