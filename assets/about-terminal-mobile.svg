@@ -19,8 +19,7 @@
     <text x="411" y="25" text-anchor="end" fill="#9aaec7" font-size="12" letter-spacing="2">ABOUT ME</text>
     <path d="M1 42h428" stroke="#31435c"/>
     <rect x="14" y="54" width="402" height="35" rx="6" fill="#0b121f" stroke="#26374f"/>
-    <text x="25" y="76" font-size="14" fill="#cbd8e8"><tspan fill="#81c7a3">vincentpejaner@github</tspan><tspan fill="#a8bad1">:~$ </tspan>vincentfetch</text>
-    <rect x="282" y="65" width="7" height="13" rx="1" fill="#81c7a3" opacity=".8"/>
+    <text x="25" y="76" font-size="14" fill="#cbd8e8"><tspan fill="#81c7a3">vincentpejaner@github</tspan><tspan fill="#a8bad1">:~$ </tspan>vincentfetch<tspan dx="2" font-size="12" fill="#81c7a3" opacity=".8" aria-hidden="true">&#x2588;</tspan></text>
     <rect x="14" y="101" width="150" height="150" rx="8" fill="#0a111e" stroke="#2c415c"/>
     <g transform="translate(19.3 106.3) scale(.54)" fill="none" stroke-linecap="round">
         <path stroke="#ffebc6" stroke-width="2.16" d="M1.5 1.5h.04M4.5 1.5h.04M7.5 1.5h.04M10.5 1.5h.04M13.5 1.5h.04M16.5 1.5h.04M19.5 1.5h.04M22.5 1.5h.04M25.5 1.5h.04M28.5 1.5h.04M31.5 1.5h.04M34.5 1.5h.04M37.5 1.5h.04M40.5 1.5h.04M43.5 1.5h.04M67.5 1.5h.04
